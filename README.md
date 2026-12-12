@@ -5,7 +5,7 @@ A structured, daily commitment to becoming an industry-ready Software Engineer /
 ## 🎯 My Goal
 
 - **Target:** Software Engineering / AI-ML Engineering roles
-- **Minimum Package:** 7 LPA+
+- **Minimum Package:** 7 LPA and above
 - **Target Companies:** KPMG, Deloitte, Accenture, IBM, Oracle, SAP and other product-based companies.
 - **Start Date:** 11 December 2026
 - **Graduation:** 2027
