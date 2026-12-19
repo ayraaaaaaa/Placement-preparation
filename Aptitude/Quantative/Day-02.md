@@ -1,6 +1,6 @@
 # Day 2 – Quantitative Aptitude
 
-**Date:** 17 December 2026   
+**Date:** 17 December 2026  
 **Category:** Placement Preparation  
 **Subject:** Quantitative Aptitude
 
