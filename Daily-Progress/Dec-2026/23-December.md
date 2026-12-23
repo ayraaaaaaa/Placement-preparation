@@ -1,6 +1,6 @@
 # Day 13 – Placement Preparation
 
-**Date:** December 23, 2026  
+**Date:** December 23, 2026 
 **Focus:** DSA in Java & Python Basics Revision
 
 ## Today's Focus
