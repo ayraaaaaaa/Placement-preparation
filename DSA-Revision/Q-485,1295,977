@@ -1,0 +1,35 @@
+# DSA Revision – Java
+
+**Date:** December 24, 2026
+**Language:** Java
+**Focus:** Previously Solved Problems Revision
+
+## Problems Revised
+
+- [x] LeetCode 485 – Max Consecutive Ones
+- [x] LeetCode 1295 – Find Numbers with Even Number of Digits
+- [x] LeetCode 977 – Squares of a Sorted Array
+
+## Revision Summary
+
+| Problem | Approach | Key Concept |
+|---|---|---|
+| Q485 | Single Pass | Consecutive Counting |
+| Q1295 | Digit Counting | Array Traversal |
+| Q977 | Two Pointers | Sorted Array |
+
+## Revision Goals
+
+- [x] Recall the original approach
+- [x] Understand the logic without referring to the solution
+- [x] Review time and space complexity
+- [x] Strengthen problem-solving recall
+
+## Outcome
+
+Revised 3 previously solved DSA problems to reinforce concepts and improve retention.
+
+## Status
+
+- [x] Revision Completed
+- [x] Concepts Refreshed
