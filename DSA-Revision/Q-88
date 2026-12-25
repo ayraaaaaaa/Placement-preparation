@@ -1,0 +1,23 @@
+# Q88 – DSA Revision
+
+**Date:** December 25, 2026
+**Language:** Java
+**Topic:** Arrays
+**Approach:** Three Pointers
+
+## Problems Revised
+- [x] LeetCode 88 – Merge Sorted Array
+
+## Revision Summary
+- `p1 = m-1`, `p2 = n-1`, `p3 = m+n-1`
+- Compare elements from the end.
+- Place the larger element at `p3`.
+- Continue until `nums2` is fully merged.
+
+## Complexity
+- **Time:** O(m+n)
+- **Space:** O(1)
+
+## Status
+- [x] Logic Revised
+- [x] Code Practiced
