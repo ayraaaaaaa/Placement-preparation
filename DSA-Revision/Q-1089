@@ -1,0 +1,24 @@
+# Q1089 – Duplicate Zeros (Revision)
+
+**Date:** December 27, 2026  
+**Language:** Java  
+**Topic:** Arrays, Two Pointers  
+**Revision Focus:** In-place shifting and boundary handling
+
+## Revision Summary
+- [x] Revised the problem and logic
+- [x] Practiced shifting elements to duplicate zeros
+- [x] Reviewed index boundaries and array length limits
+- [x] Revisited confusing parts of the solution
+
+## Key Learning
+- Duplicate each zero while keeping the original array length fixed.
+- Handle elements from the end to avoid overwriting values.
+- Be careful with index boundaries when shifting elements.
+- Revisit the logic to strengthen understanding instead of memorizing code.
+
+## Status
+- [x] Problem Revised
+- [x] Logic Reviewed
+- [x] Confusion Fully Resolved
+- [x] Solve Independently Without Help
